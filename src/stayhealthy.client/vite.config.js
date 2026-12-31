@@ -5,6 +5,8 @@ const target = process.env.ASPNETCORE_URLS?.split(';')[0] ?? 'http://localhost:5
 
 export default defineConfig({
   plugins: [react()],
+  // The production build goes into the server folder, and ASP.NET Core serves it from there.
+  build: { outDir: '../StayHealthy.Server/build', emptyOutDir: true },
   server: {
     port: 5173,
     strictPort: true,

@@ -2,6 +2,7 @@
 **/obj
 **/node_modules
 **/dist
+src/StayHealthy.Server/build
 **/.vs
 **/*.user
 .git

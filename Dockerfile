@@ -15,7 +15,7 @@ RUN dotnet publish StayHealthy.Server/StayHealthy.Server.csproj -c Release -o /a
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 COPY --from=build /app ./
-COPY --from=client /client/dist ./wwwroot
+COPY --from=client /StayHealthy.Server/build ./build
 RUN mkdir data && chown app:app data
 USER app
 

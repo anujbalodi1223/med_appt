@@ -9,7 +9,11 @@ using StayHealthy.Server.Data;
 using StayHealthy.Server.Models;
 using StayHealthy.Server.Services;
 
-var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateBuilder(new WebApplicationOptions
+{
+    Args = args,
+    WebRootPath = "build" // React production build
+});
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();

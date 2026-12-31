@@ -483,5 +483,8 @@ $RECYCLE.BIN/
 
 
 
+# React production build
+src/StayHealthy.Server/build/
+
 # SQLite database (only used by the Docker image)
 *.db

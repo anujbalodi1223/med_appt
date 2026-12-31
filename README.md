@@ -1,8 +1,8 @@
-# StayHealthy
+# Medical Appointment Booking
 
-**Project name:** StayHealthy, a medical appointment booking web application
+**Project name:** Medical Appointment Booking
 
-StayHealthy lets patients find doctors by speciality, book and cancel appointments, request an instant consultation, review doctors, and view a sample medical report.
+The app is called StayHealthy. It lets patients find doctors by speciality, book and cancel appointments, request an instant consultation, review doctors, and view a sample medical report.
 
 Built on the Visual Studio "React and ASP.NET Core" template: `StayHealthy.Server` (Web API) and `stayhealthy.client` (React + Vite). Running the server also starts the React dev server.
 
@@ -28,8 +28,8 @@ Built on the Visual Studio "React and ASP.NET Core" template: `StayHealthy.Serve
 You need the .NET 8 SDK, SQL Server LocalDB (installed with Visual Studio 2022) and Node.js 20.19 or later.
 
 ```bash
-git clone https://github.com/anujbalodi1223/StayHealthy.git
-cd StayHealthy
+git clone https://github.com/anujbalodi1223/med_appt.git
+cd med_appt
 dotnet run --project src/StayHealthy.Server
 ```
 
@@ -47,6 +47,8 @@ cd src/stayhealthy.client
 npm install
 npm run build
 ```
+
+This creates the `build` folder inside `src/StayHealthy.Server`, and the server serves it.
 
 ### Docker
 

@@ -26,7 +26,7 @@ export default function App() {
           <Route path="/" element={<Landing_Page />} />
           <Route path="/signup" element={<Sign_Up />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/appointments" element={<BookingConsultation />} />
+          <Route path="/appointments/:view?" element={<BookingConsultation />} />
           <Route path="/instant-consultation" element={<InstantConsultation />} />
           <Route path="/reviews" element={<Private><GiveReviews /></Private>} />
           <Route path="/profile" element={<Private><ProfileCard /></Private>} />
