@@ -1,0 +1,16 @@
+
+> stayhealthy.client@1.0.0 build
+> vite build
+
+[36mvite v8.4.6 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 41 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                             1.17 kB │ gzip:  0.53 kB
+dist/assets/figtree-latin-ext-wght-normal-BIPWKNyR.woff2    9.86 kB
+dist/assets/figtree-latin-wght-normal-BotCrtXF.woff2       19.47 kB
+dist/assets/index-zd34bz0N.css                             11.22 kB │ gzip:  6.07 kB
+dist/assets/index-CA9hMeYK.js                             276.22 kB │ gzip: 86.50 kB
+
+[32m✓ built in 175ms[39m
